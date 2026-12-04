@@ -10,7 +10,7 @@ It is built with [React](https://reactjs.org/), [Next.js](https://nextjs.org/), 
 
 ## How to run ▶️
 
-The app is live on: [Rick and Morty Wiki](https://rick-n-morty-wiki.netlify.com/)
+The app is live on: [[Rick and Morty Wiki](https://rick-n-morty-wiki.netlify.app)]([https://rick-n-morty-wiki.netlify.com/](https://rick-n-morty-wiki.netlify.app)
 
 Alternatively, you can build it from source following the steps bellow:
 
